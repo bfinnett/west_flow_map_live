@@ -33495,9 +33495,7 @@
    "mean_abs": 64.4
   }
  ],
- "notes": [
-  "input missing: eia interchange pages"
- ],
+ "notes": [],
  "excluded": [
   {
    "id": "path_c",
