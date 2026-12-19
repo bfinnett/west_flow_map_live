@@ -1,6 +1,10 @@
 {
- "generated_utc": "2026-12-17T14:02Z",
+ "generated_utc": "2026-12-19T01:57Z",
  "days": [
+  {
+   "day": "2026-12-17",
+   "file": "wfm_day_20261217.json"
+  },
   {
    "day": "2026-12-16",
    "file": "wfm_day_20261216.json"
